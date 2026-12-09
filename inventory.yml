@@ -1,0 +1,18 @@
+defaults:
+  device_type: linux
+  username: root
+  key_file: ~/.ssh/id_netdevops
+
+routers:
+  - name: R1
+    host: 172.20.0.11
+    router_id: 1.1.1.1
+    expected_neighbors: 1
+  - name: R2
+    host: 172.20.0.12
+    router_id: 2.2.2.2
+    expected_neighbors: 2
+  - name: R3
+    host: 172.20.0.13
+    router_id: 3.3.3.3
+    expected_neighbors: 1
